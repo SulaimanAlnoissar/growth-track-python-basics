@@ -1,0 +1,7 @@
+Growth Track Python Basics Report
+---------------------------------
+Sulaiman studied Python and scored 90
+Noura studied AI and scored 85
+Abdullah studied Git and scored 78
+
+Average score: 84.33
