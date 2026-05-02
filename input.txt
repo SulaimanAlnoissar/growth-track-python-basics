@@ -1,0 +1,3 @@
+Sulaiman,Python,90
+Noura,AI,85
+Abdullah,Git,78
